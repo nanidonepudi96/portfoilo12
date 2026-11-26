@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spice Garden Restaurant</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, "Times New Roman", serif; color: #3b2a20; background: #fff8ee; line-height: 1.6; }
+  a { text-decoration: none; }
+
+  header { background: #7a1f1f; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { color: #ffe8b0; font-size: 24px; }
+  header nav a { color: #fff; margin-left: 18px; }
+  header nav a:hover { color: #ffd166; }
+
+  .hero { background: linear-gradient(135deg, #7a1f1f, #c8481e); color: #fff; text-align: center; padding: 90px 20px; }
+  .hero h2 { font-size: 44px; margin-bottom: 10px; }
+  .hero p { font-size: 18px; margin-bottom: 25px; }
+  .btn { display: inline-block; background: #ffd166; color: #5a1414; padding: 12px 28px; border-radius: 30px; font-weight: bold; }
+  .btn:hover { background: #fff; }
+
+  section { max-width: 1000px; margin: auto; padding: 55px 20px; }
+  h3.title { text-align: center; font-size: 30px; color: #7a1f1f; margin-bottom: 30px; }
+
+  .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .dish { background: #fff; border: 1px solid #ecd9bd; border-radius: 10px; padding: 16px; display: flex; gap: 14px; align-items: center; }
+  .dish .icon { font-size: 40px; }
+  .dish .text { flex: 1; }
+  .dish h4 { color: #3b2a20; }
+  .dish p { font-size: 14px; color: #6b5444; }
+  .price { color: #c8481e; font-weight: bold; }
+
+  .offers { background: #ffe8b0; }
+  .offer-list { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+  .offer { background: #7a1f1f; color: #fff; padding: 22px; border-radius: 10px; flex: 1 1 250px; text-align: center; }
+  .offer h4 { font-size: 22px; color: #ffd166; }
+
+  .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .review { background: #fff; padding: 20px; border-radius: 10px; border-top: 4px solid #c8481e; }
+  .stars { color: #f4a300; }
+  .review p { margin: 8px 0; font-style: italic; }
+
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 6px; }
+  .map { margin-top: 20px; background: #ecd9bd; height: 160px; border-radius: 10px; line-height: 160px; font-size: 18px; }
+
+  footer { background: #3b2a20; color: #ecd9bd; text-align: center; padding: 18px; }
+
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 32px; }
+    header { justify-content: center; }
+    header nav a { margin: 0 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🍛 Spice Garden</h1>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#offers">Offers</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Home-style Indian food, made fresh</h2>
+  <p>Biryani, curries and tandoori from our kitchen to your table.</p>
+  <a class="btn" href="#menu">View menu</a>
+</div>
+
+<section id="menu">
+  <h3 class="title">Our Menu</h3>
+  <div class="menu">
+    <div class="dish"><span class="icon">🍚</span><div class="text"><h4>Chicken Biryani</h4><p>Basmati rice cooked with spiced chicken</p></div><span class="price">₹220</span></div>
+    <div class="dish"><span class="icon">🧀</span><div class="text"><h4>Paneer Butter Masala</h4><p>Soft paneer in a creamy tomato gravy</p></div><span class="price">₹180</span></div>
+    <div class="dish"><span class="icon">🍗</span><div class="text"><h4>Tandoori Chicken</h4><p>Smoky chicken grilled in a clay oven</p></div><span class="price">₹250</span></div>
+    <div class="dish"><span class="icon">🫓</span><div class="text"><h4>Butter Naan</h4><p>Soft bread brushed with butter</p></div><span class="price">₹40</span></div>
+    <div class="dish"><span class="icon">🥘</span><div class="text"><h4>Veg Meals</h4><p>Rice, curries, dal, curd and a sweet</p></div><span class="price">₹150</span></div>
+    <div class="dish"><span class="icon">🍮</span><div class="text"><h4>Gulab Jamun</h4><p>Two warm sweets in sugar syrup</p></div><span class="price">₹60</span></div>
+  </div>
+</section>
+
+<div class="offers" id="offers">
+  <section>
+    <h3 class="title">Special Offers</h3>
+    <div class="offer-list">
+      <div class="offer"><h4>20% off</h4><p>On all orders above ₹500</p></div>
+      <div class="offer"><h4>Free dessert</h4><p>With every family combo</p></div>
+      <div class="offer"><h4>Sunday buffet</h4><p>Unlimited food for ₹299</p></div>
+    </div>
+  </section>
+</div>
+
+<section id="reviews">
+  <h3 class="title">What Our Customers Say</h3>
+  <div class="reviews">
+    <div class="review"><div class="stars">★★★★★</div><p>The biryani was full of flavour and the service was quick.</p><strong>Anitha</strong></div>
+    <div class="review"><div class="stars">★★★★☆</div><p>Great paneer dishes. A nice place to visit with family.</p><strong>Suresh</strong></div>
+    <div class="review"><div class="stars">★★★★★</div><p>Clean, friendly and good value. I come here every Sunday.</p><strong>Priya</strong></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h3 class="title">Visit Us</h3>
+  <p>📍 MG Road, Vijayawada, Andhra Pradesh</p>
+  <p>📞 +91 98765 43210</p>
+  <p>🕒 Open daily, 11:00 AM to 11:00 PM</p>
+  <div class="map">Map location here</div>
+</section>
+
+<footer>© 2026 Spice Garden Restaurant</footer>
+
+</body>
+</html>
